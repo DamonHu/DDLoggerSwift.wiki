@@ -43,36 +43,23 @@ printPrivacy(log) // Outputs encrypted data. Encryption details can be found in 
 
 ### **4. Log Output Format**  
 
-#### ✅ **Info Log**  
 ```
 ✅ [2025-03-19T03:11:59Z] [INFO] File: TalkViewModel.swift | Line: 730 | Function: _bindRequest() |
 ---------------------------------
 Log message
-```
 
-#### ⚠️ **Warning Log**  
-```
 ⚠️ [2025-03-19T03:11:59Z] [WARN] File: TalkViewModel.swift | Line: 730 | Function: _bindRequest() |
 ---------------------------------
 Warning message
-```
 
-#### ❌ **Error Log**  
-```
 ❌ [2025-03-19T03:11:59Z] [ERROR] File: TalkViewModel.swift | Line: 730 | Function: _bindRequest() |
 ---------------------------------
 Error message
-```
 
-#### ⛔️ **Privacy Log (Encrypted Data)**  
-```
 ⛔️ [2025-03-19T03:11:59Z] [PRIVACY] File: TalkViewModel.swift | Line: 730 | Function: _bindRequest() |
 ---------------------------------
 AAuKjIm5hC2jiPqz7OKHAngWspeACyWZufDguqdOcugituhWV8jnbr/6SHYoK0/9
-```
 
-#### 💜 **Debug Log (Not Stored in Database by Default)**  
-```
 💜 [2025-03-19T03:11:59Z] [DEBUG] File: TalkViewModel.swift | Line: 730 | Function: _bindRequest() |
 ---------------------------------
 Test output, not stored in the database by default.
