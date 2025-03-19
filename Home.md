@@ -1,11 +1,3 @@
-## sensitive information output encryption and decryption
+**DDLoggerSwift** is an iOS library that displays log output as a floating overlay on the screen. It allows easy logging and supports log file sharing and uploading, making it convenient for debugging on a real device without an Xcode connection. Users can share and filter logs effortlessly.  
 
-If there is sensitive information that you don't want users to see when debugging, you can set encryption in two simple steps
-
-```
-// 1. Set the encryption password,  32 characters
-DDLoggerSwift.privacyLogPassword = "12345678901234561234567890123456"
-
-// 2, output encrypted content
-printPrivacy("This is test data 222 for encrypted data")
-```
+This project uses **SQLite** for efficient log storage while ensuring insertion order. It does not affect UI performance or interactions, ensuring high runtime efficiency.
