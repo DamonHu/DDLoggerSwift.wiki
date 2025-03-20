@@ -1,4 +1,4 @@
-This library stores log information using SQLite. You can use any generic SQLite viewer or the [[DDLoggerSwift_Mac](https://github.com/DamonHu/DDLoggerSwift_Mac)](https://github.com/DamonHu/DDLoggerSwift_Mac) client to view the SQLite files exported by `DDLoggerSwift`.
+This library stores log information using SQLite. You can use any generic SQLite viewer or the [[DDLoggerClient](https://github.com/DamonHu/DDLoggerClient)](https://github.com/DamonHu/DDLoggerClient) client to view the SQLite files exported by `DDLoggerSwift`.
 
 The client is developed using `SwiftUI` and is specifically designed to parse logs from `DDLoggerSwift`, making log viewing more convenient.
 
@@ -31,4 +31,4 @@ Add the following keys to your `info.plist` file:
 
 **Note:** The `type` value in `NSBonjourServices` must match the `DDLoggerSwift.socketType`. You can customize `socketType` in `DDLoggerSwift`, but if you modify it, ensure that `info.plist` reflects the same change.
 
-With this configuration, you can view logs from devices on the same local network using [[DDLoggerSwift_Mac](https://github.com/DamonHu/DDLoggerSwift_Mac)](https://github.com/DamonHu/DDLoggerSwift_Mac) without any additional setup.
+With this configuration, you can view logs from devices on the same local network using [[DDLoggerClient](https://github.com/DamonHu/DDLoggerClient)](https://github.com/DamonHu/DDLoggerClient) without any additional setup.
